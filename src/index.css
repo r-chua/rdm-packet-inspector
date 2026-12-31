@@ -3,6 +3,8 @@
 /* Make the `dark:` variant follow the data attribute, not the OS setting */
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
+@custom-variant tall (@media (min-height: 40rem));
+
 /* Nocturne palette. Derived colors use color-mix on --fg so every tint
    tracks the theme's ink automatically. */
 :root {

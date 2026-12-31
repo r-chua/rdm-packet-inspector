@@ -45,7 +45,7 @@ export function PacketInspector() {
   };
 
   return (
-    <div className="flex flex-col h-screen">
+    <div className="flex flex-col md:tall:h-screen">
       <header
         className={cn(
           'flex items-center',
