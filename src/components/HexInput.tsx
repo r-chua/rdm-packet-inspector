@@ -41,11 +41,11 @@ export function HexInput({ onParse }: HexInputProps) {
 
   return (
     <section aria-label="Hex Input">
-      <form className="flex gap-4">
+      <form className="flex gap-4 flex-col md:flex-row">
         <textarea
           id="hex-input"
           className={cn(
-            'flex-1 min-w-0 h-[75px]',
+            'md:flex-1 min-w-0 h-18.75',
             'py-2 px-2.5',
             'block w-full rounded-md',
             'bg-surface',
@@ -68,7 +68,7 @@ export function HexInput({ onParse }: HexInputProps) {
           }}
         />
 
-        <div className="flex flex-col flex-none w-[210px] gap-2">
+        <div className="flex flex-col flex-none md:w-52.5 gap-2">
           <div>
             <select
               id="hex-select"
@@ -77,7 +77,7 @@ export function HexInput({ onParse }: HexInputProps) {
                 'w-full min-w-0',
                 'rounded-md',
                 'bg-surface',
-                'border border-border text-sm',
+                'border border-border sm:text-sm',
                 'hover:border-fg/45',
                 'focus-visible:outline-2 focus-visible:outline-offset-2',
                 'focus-visible:outline-focus'
@@ -98,7 +98,7 @@ export function HexInput({ onParse }: HexInputProps) {
               ))}
             </select>
           </div>
-          <div className="flex gap-1.5">
+          <div className="flex gap-1.5 h-11 md:h-auto">
             <button
               type="submit"
               onClick={(e) => {
@@ -106,11 +106,11 @@ export function HexInput({ onParse }: HexInputProps) {
                 handleSubmit();
               }}
               className={cn(
-                'flex-1',
+                'flex-2',
                 'px-2 py-1 rounded-md',
                 'bg-transparent',
                 'border border-accent',
-                'text-accent text-sm',
+                'text-accent sm:text-sm',
                 'hover:bg-accent/10 active:bg-accent/20',
                 'focus-visible:outline-2 focus-visible:outline-offset-2',
                 'focus-visible:outline-focus'
@@ -123,10 +123,10 @@ export function HexInput({ onParse }: HexInputProps) {
               type="button"
               onClick={handleClear}
               className={cn(
-                'flex-none',
+                'flex-1 md:flex-none',
                 'px-2 py-1 rounded-md',
                 'bg-transparent',
-                'text-fg-muted text-sm',
+                'text-fg-muted sm:text-sm',
                 'border border-border',
                 'hover:bg-fg/8 active:bg-fg/15',
                 'focus-visible:outline-2 focus-visible:outline-offset-2',
