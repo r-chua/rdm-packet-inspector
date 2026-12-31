@@ -30,7 +30,7 @@ export function StatusBar({ byteCount, selectedField }: StatusBarProps) {
       )}
     >
       {SHORTCUTS.map(({ keys, action }) => (
-        <span key={action}>
+        <span key={action} className="pointer-coarse:hidden">
           <kbd className="font-mono">{keys}</kbd>{' '}
           <span className="text-fg-muted/80">{action}</span>
         </span>
