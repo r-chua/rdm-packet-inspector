@@ -30,8 +30,13 @@ export function PacketSummary({ packet }: PacketSummaryProps) {
         aria-hidden="true"
       ></div>
 
-      <dl className="flex items-center gap-3.5">
-        <div className="shrink-0">
+      <dl
+        className={cn(
+          'grid items-center gap-3',
+          'grid-cols-2 md:grid-cols-[auto_1fr_auto_auto]'
+        )}
+      >
+        <div className="justify-self-start">
           <dt className="sr-only">Direction</dt>
           <dd
             className={cn(
@@ -43,9 +48,19 @@ export function PacketSummary({ packet }: PacketSummaryProps) {
           </dd>
         </div>
 
-        <div className="min-w-0 flex flex-col gap-px">
+        <div
+          className={cn(
+            'min-w-0 grid md:gap-y-px',
+            'col-span-full md:col-span-1'
+          )}
+        >
           <dt className="sr-only">Parameter</dt>
-          <dd className="font-medium text-[19px] leading-[1.1] tracking-tight truncate">
+          <dd
+            className={cn(
+              'font-medium text-[19px] leading-[1.1]',
+              'tracking-tight truncate'
+            )}
+          >
             {packet.parameterId.value.name}
           </dd>
           <dd className={QUIET_MONO}>
@@ -55,14 +70,20 @@ export function PacketSummary({ packet }: PacketSummaryProps) {
           </dd>
         </div>
 
-        <div className="ml-auto shrink-0">
+        <div className="col-span-full md:col-span-1">
           <dt className="sr-only">Source to destination</dt>
-          <dd className={cn(QUIET_MONO, 'text-right leading-snug')}>
+          <dd className={QUIET_MONO}>
             {packet.sourceUid.value} → {packet.destinationUid.value}
           </dd>
         </div>
 
-        <div className="shrink-0">
+        <div
+          className={cn(
+            'col-start-2 row-start-1',
+            'md:col-start-auto md:row-start-auto',
+            'justify-self-end'
+          )}
+        >
           <dt className="sr-only">Checksum</dt>
           <dd
             className={cn(
