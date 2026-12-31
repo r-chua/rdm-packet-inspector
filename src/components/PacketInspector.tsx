@@ -49,7 +49,7 @@ export function PacketInspector() {
       <header
         className={cn(
           'flex items-center',
-          'bg-linear-to-b from-fg-/5 to-transparent',
+          'bg-linear-to-b from-fg/5 to-transparent',
           'p-4 gap-4'
         )}
       >
