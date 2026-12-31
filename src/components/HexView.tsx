@@ -198,7 +198,7 @@ export function HexView({
             >
               Offset
             </th>
-            {Array.from({ length: 16 }, (_, i) => (
+            {Array.from({ length: BYTES_PER_ROW }, (_, i) => (
               <th
                 key={i}
                 scope="col"
